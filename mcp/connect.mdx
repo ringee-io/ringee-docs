@@ -128,6 +128,17 @@ ringee whoami
 </Tab>
 </Tabs>
 
+## Try it
+
+Once connected, start with one of these prompts:
+
+- **Plan the day**: "Which callbacks are due today? For each one, tell me what we discussed last time."
+- **Build a call queue**: "Create a call session with the contacts whose last call ended as interested, and give me the link."
+- **Review the results**: "How did our calls go in the last 30 days? Show the answer rate, the meetings booked and the best time to call."
+- **Call with an AI voice agent**: "Have my appointment booking agent call Ana López. Show me the agent and the number first, and start only after I confirm."
+
+An AI voice agent call is a real call that uses your Ringee credits. See [Safety and confirmations](/mcp/safety) for the actions that need your approval.
+
 ## Connection URLs
 
 Some clients only accept a URL and cannot sign in. For those, Ringee issues a **connection URL** that carries an API key. Prefer [signing in](#sign-in-with-your-ringee-account) wherever the client supports it: a connection URL is a secret by itself.
@@ -191,6 +202,20 @@ You can also use the MCP Inspector:
 ```bash
 npx @modelcontextprotocol/inspector
 ```
+
+## Troubleshooting
+
+| What you see                                                                          | What to do                                                                                                               |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| The sign-in page does not recognize your email                                        | Use the email of your Ringee account. To get an account, [request access](https://www.ringee.io/request-demo).           |
+| "Verify your phone number in the Ringee dashboard before connecting an AI assistant." | Open the dashboard, verify your phone number and connect again.                                                          |
+| "This connection was not granted access to the active organization."                  | Reconnect and select that organization when you approve the connection, or switch to a workspace the connection can use. |
+| "Campaigns require an active organization workspace."                                 | Ask the assistant to switch to your organization. See [Workspaces](/mcp/workspaces).                                     |
+| "This action is restricted to organization admins"                                    | Ask an admin of the organization to do it.                                                                               |
+| `insufficient_credits`                                                                | Add credits in the dashboard and try again.                                                                              |
+| `410 Gone`                                                                            | The client uses a [retired URL](#retired-urls). Replace it with `https://api.ringee.io/api/mcp` and sign in.             |
+
+If the problem continues, write to [hello@ringee.io](mailto:hello@ringee.io) with the message you saw and the time it happened.
 
 ## Self-hosting
 
