@@ -128,6 +128,15 @@ ringee whoami
 </Tab>
 </Tabs>
 
+## Ringee in Claude's directory
+
+Claude's directory lists Ringee at its own address, `https://api.ringee.io/api/mcp/directory`. You sign in with the same account and work in the same workspaces. It differs from `https://api.ringee.io/api/mcp` in what the people you call are told:
+
+- **AI voice agent calls announce themselves.** On every call started there, the agent opens by saying that it is an AI assistant calling for your company and that the call is recorded. If the agent's greeting does not name the agent and your company, Ringee does not place the call. Add `{{agent_name}}` and `{{company_name}}` to the greeting in the agent's **Conversation** tab.
+- **Conversations stay in Ringee.** It never returns recordings, transcripts, summaries or analyses of other calls. You can read the result of the AI voice agent calls that you start there.
+
+The tools for lead qualification agents and AI pipelines are available only at `https://api.ringee.io/api/mcp`. Your agents, and the calls you start anywhere else, do not change.
+
 ## Try it
 
 Once connected, start with one of these prompts:
