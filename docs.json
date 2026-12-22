@@ -69,6 +69,11 @@
             ]
           },
           {
+            "group": "Integrations",
+            "icon": "plug",
+            "pages": ["integrations/hubspot"]
+          },
+          {
             "group": "Telephony Providers",
             "icon": "tower-broadcast",
             "pages": [

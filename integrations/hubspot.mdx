@@ -1,0 +1,103 @@
+---
+title: HubSpot
+description: "Connect Ringee to HubSpot, link your team, and see every call on the contact's timeline"
+---
+
+Ringee connects to HubSpot so your team can call its contacts from the browser and keep the record in HubSpot. Contacts and companies come into Ringee. Calls, outcomes, notes, recordings and meetings go back to the contact in HubSpot.
+
+## Before you start
+
+- **A Ringee account.** To connect an organization, you need to be one of its admins.
+- **A HubSpot user with Super Admin or App Marketplace access permissions.** Any HubSpot plan works, including Free.
+- **Phone numbers on your contacts.** Contacts without a phone number are not imported.
+
+## Install the app
+
+<Steps>
+  <Step title="Open the CRM settings in Ringee">
+    Sign in at [ringee.io](https://www.ringee.io/dashboard/settings/integrations). You land on **Integrations**, on the **CRM** tab. From anywhere else in Ringee, open **Settings**, then **CRM**.
+  </Step>
+  <Step title="Choose where the connection lives">
+    Under **Available integrations**, click **Connect HubSpot**. Pick your organization to share the connection with your team, or **Personal workspace** to log only your own calls. Click **Continue to HubSpot**.
+
+    <Frame>
+      <img src="/images/hubspot/connect.png" alt="Dialog to connect HubSpot to a personal workspace or an organization" />
+    </Frame>
+
+  </Step>
+  <Step title="Choose the HubSpot account">
+    Select the account to connect and click **Choose Account**. If you manage several accounts, check the account ID first.
+  </Step>
+  <Step title="Review the permissions">
+    Click **Connect app**. HubSpot sends you back to Ringee, where the connection shows as **Connected**.
+  </Step>
+</Steps>
+
+Ringee starts importing your contacts and companies right away. After that, it checks HubSpot for changes every 30 minutes. To check sooner, click **Sync now**.
+
+## What Ringee can access
+
+| HubSpot permission       | What Ringee uses it for                                                             |
+| ------------------------ | ----------------------------------------------------------------------------------- |
+| Contacts, read and write | Import contacts, create the ones you call, and log calls, notes, tasks and meetings |
+| Companies, read          | Import companies and link them to their contacts                                    |
+| Owners, read             | Match each Ringee member with their HubSpot user                                    |
+| Lists, read (optional)   | Show your contact lists                                                             |
+| Files, write (optional)  | Attach call recordings to the contact                                               |
+
+Ringee fills in empty properties on existing HubSpot records. It does not overwrite a name, email or phone number that is already there.
+
+## Link your team
+
+Open **Manage Connection** and go to **Team**. Ringee links each member to the HubSpot user with the same email. If the emails differ, choose the HubSpot user from the list.
+
+Calls are then owned by that user in HubSpot. So are the contacts a member's first call creates.
+
+<Frame>
+  <img
+    src="/images/hubspot/team.png"
+    alt="Team tab linking a Ringee member to a HubSpot user"
+  />
+</Frame>
+
+## Use the app
+
+1. Search for a contact in **Call** and call it.
+2. Take notes during the call.
+3. Hang up, choose an outcome, and click **Save & close**.
+
+The call appears on the contact's timeline in HubSpot with its outcome, notes and duration. If the call was recorded, the recording is attached in a note.
+
+<Frame>
+  <img
+    src="/images/hubspot/timeline.png"
+    alt="A Ringee call on a HubSpot contact timeline with its outcome and notes"
+  />
+</Frame>
+
+Calls that connect are sent to HubSpot when you save the outcome, or when you skip it.
+
+## Fix a call that did not sync
+
+Open **Manage Connection** and go to **Sync History**. It lists the last 50 calls with their status. You can retry a failed call. If a phone number matches more than one contact, choose the right one.
+
+## Disconnect or uninstall
+
+- **Pause syncing:** open the menu on the HubSpot connection in Ringee and click **Disconnect**. Your sync history and the records in HubSpot stay as they are. You can reconnect at any time.
+- **Remove the connection:** click **Forget connection**. Ringee permanently deletes the tokens, contact links and sync history. Records already in HubSpot are not touched, and imported contacts stay in Ringee.
+- **Uninstall from HubSpot:** in HubSpot, open your connected apps and uninstall Ringee. See [HubSpot's guide](https://knowledge.hubspot.com/integrations/connect-apps-to-hubspot).
+
+## Get help
+
+Email [hello@ringee.io](mailto:hello@ringee.io) or visit the [support page](https://www.ringee.io/support).
+
+## Next steps
+
+<CardGroup cols={2}>
+  <Card title="Public API" icon="code" href="/api/overview">
+    Send contacts to Ringee and receive events
+  </Card>
+  <Card title="MCP" icon="robot" href="/mcp/overview">
+    Use Ringee from Claude and ChatGPT
+  </Card>
+</CardGroup>
